@@ -39,3 +39,5 @@ function selection_sort_inplace(arr) {
   }
   return arr;
 }
+
+
